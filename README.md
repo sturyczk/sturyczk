@@ -1,4 +1,8 @@
 ## Hi there 👋
+## I'm Current Computer Science Student, focusing on cybersecurity
+## Currently learning python
+## Knowledge in java
+## Linkedin: https://www.linkedin.com/in/kylie-sturycz/
 
 <!--
 **sturyczk/sturyczk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
